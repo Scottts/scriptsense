@@ -23,6 +23,9 @@
 
 ---
 
+> [!WARNING]
+> **ScriptSense is no longer actively maintained and is considered abandonware.** While the current build is stable, compatibility with future Roblox Studio updates is not guaranteed, so **use it at your own risk.**
+
 > [!NOTE]
 > This repository is the **public hub** for ScriptSense, which is used for documentation, issue reporting, security reports, and updates.  
 > The full plugin source is currently **not public**.
